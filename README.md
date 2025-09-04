@@ -1,14 +1,8 @@
-"# OnlineFoodOrderApp"
-
-
-
-
+## OnlineFoodOrderApp
 
 A Spring Boot based Online Food Ordering Application with \*\*Swagger API Documentation\*\*.
 
-
-
-\## Features
+## Features
 
 \- Manage restaurants, foods,users and orders.
 
@@ -18,7 +12,7 @@ A Spring Boot based Online Food Ordering Application with \*\*Swagger API Docume
 
 
 
-\## How to Run
+## How to Run
 
 
 
@@ -44,7 +38,7 @@ mvn clean package \&\& java -jar target/\*.jar
 
 
 
-\## Swagger
+## Swagger
 
 After the app starts, open the Swagger UI:
 
@@ -62,7 +56,7 @@ http://localhost:8089/swagger-ui/index.html
 
 
 
-\## Tech Stack
+## Tech Stack
 
 \- Spring Boot
 
@@ -78,7 +72,7 @@ http://localhost:8089/swagger-ui/index.html
 
 
 
-\## Configuration
+## Configuration
 
 Add your database config in `src/main/resources/application.properties`:
 
